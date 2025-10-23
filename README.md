@@ -1,6 +1,5 @@
 ##### 👋 Hello, I’m Shoichi (Arunwat) 🇯🇵-🇹🇭
 - Currently taking a job position as Backend Developer
-- @HYBIOT CO., LTD. (PLUM) since 6 Oct 2025 - Present
 - @HUMAN ANALYTIC TECHNOLOGY (THAILAND) CO., LTD. since 1 Oct 2025 - 30 Sep 2025
   
 ##### 👀 I’m interested in
