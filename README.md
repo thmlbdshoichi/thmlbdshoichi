@@ -1,24 +1,19 @@
 ##### 👋 Hello, I’m Shoichi (Arunwat) 🇯🇵-🇹🇭
-- Currently taking a job position as Backend Developer
-- @HUMAN ANALYTIC TECHNOLOGY (THAILAND) CO., LTD. since 1 Oct 2025 - 30 Sep 2025
-  
-##### 👀 I’m interested in
+- @Local Neighborhood Market as a Chief Vegetable, Mushroom & Retail Officer since Aug 2026 - Present 🥬🍄
+- @TRIOFARM CO., LTD. as a Backend Developer(Go) since Nov 2025 - Dec 2025 & Feb 2026 - July 2026 
+- @HUMAN ANALYTIC TECHNOLOGY (THAILAND) CO., LTD. as a Software Engineer(Go) since 1 Oct 2024 - 30 Sep 2025
 
-- Full-stack Developer
+##### 👀 I’m interested in
+- Software Engineering (Go, Rust, Typescript, Python)
 - DevOps Engineering
-- Data Science -> Machine Learning Engieering | A.I.
 - Computer Network -> Service Provider Network & Cybersecurity
+- Data Science -> Machine Learning Engineering | A.I.
   
 ##### 🌱 I’m currently taking course on Udemy
-
-- เริ่มต้นสร้าง Microservices ด้วย Golang จาก Zero สู่ Hero
-- Complete Vue Developer 2023: Zero to Mastery (Pinia, Vitest)
-- The Nuxt 3 Bootcamp - The Complete Developer Guide
-- .NET 8 Microservices: DDD, CQRS, Vertical/Clean Architecture
-
+- ???
 
 ##### 🌱 Udemy Courses I have already finished
-
 - Backend Master Class [Golang + Postgres + Kubernetes + gRPC] (Recommend)
-- Go The Complete Developer's Guide (Golang)
-- Working with Microservices in Go (Golang)
+- Go The Complete Developer's Guide (Go)
+- Working with Microservices in Go (Go)
+- เริ่มต้นสร้าง Microservices ด้วย Golang จาก Zero สู่ Hero (Go)
